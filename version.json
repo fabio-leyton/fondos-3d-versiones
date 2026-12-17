@@ -1,17 +1,18 @@
 {
-  "codigo": 9,
-  "version": "0.8.0",
+  "codigo": 10,
+  "version": "0.9.0",
   "codigoMinimo": 0,
-  "apk": "https://github.com/fabio-leyton/fondos-3d-versiones/releases/download/v0.8.0/fondos3d-0.8.0.apk",
-  "sha256": "1d11b80ddc922a00721b86df0aecbde7a045b1974d5045d600abe3a726853587",
+  "apk": "https://github.com/fabio-leyton/fondos-3d-versiones/releases/download/v0.9.0/fondos3d-0.9.0.apk",
+  "sha256": "65c9ed98cecb90f27bd16f388539f5ecdba8c553248cf9ce9bf407c07b1b4934",
   "notas": {
-    "version": "0.8.0",
-    "codigo": 9,
+    "version": "0.9.0",
+    "codigo": 10,
     "fecha": "2026-12-17",
     "obligatoria": false,
     "novedades": [
-      "7 fondos nuevos con mirada: Encapuchado, Sonrisa traviesa, Mirada felina, Robot, Calavera de fuego, Búho nocturno y Visitante. Al desbloquear se abren los ojos y aparece el personaje; después te siguen al inclinar el celular y parpadean.",
-      "En Ajustes puedes poner una imagen quieta de tu fondo en la pantalla de bloqueo."
+      "29 miradas nuevas, casi todas en negro: gatos, panteras, calaveras, dragón, lobo, samurái, demonio y más.",
+      "Diseños de solo ojos: de gato, de fuego, de reptil, de galaxia, hipnóticos y otros.",
+      "9 objetos con luz propia que se encienden al desbloquear: auto, moto, bombilla, farol, espada, diamante, bola de cristal, control y guitarra."
     ],
     "mejoras": [],
     "correcciones": []
