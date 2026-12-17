@@ -1,22 +1,19 @@
 {
-  "codigo": 7,
-  "version": "0.6.0",
+  "codigo": 9,
+  "version": "0.8.0",
   "codigoMinimo": 0,
-  "apk": "https://github.com/fabio-leyton/fondos-3d-versiones/releases/download/v0.6.0/fondos3d-0.6.0.apk",
-  "sha256": "34b162d44472775e7be25063fd5d0bf5403f867b1c2aed6c0a1f876e0f9f5249",
+  "apk": "https://github.com/fabio-leyton/fondos-3d-versiones/releases/download/v0.8.0/fondos3d-0.8.0.apk",
+  "sha256": "1d11b80ddc922a00721b86df0aecbde7a045b1974d5045d600abe3a726853587",
   "notas": {
-    "version": "0.6.0",
-    "codigo": 7,
-    "fecha": "2026-11-23",
+    "version": "0.8.0",
+    "codigo": 9,
+    "fecha": "2026-12-17",
     "obligatoria": false,
     "novedades": [
-      "Diseño nuevo, oscuro con neón.",
-      "Dos formas de ver tus fondos: en galería o en grande. Cambia con el ícono de arriba.",
-      "La app avisa cuando hay una versión nueva y la instala desde ahí mismo (tus fondos no se borran)."
+      "7 fondos nuevos con mirada: Encapuchado, Sonrisa traviesa, Mirada felina, Robot, Calavera de fuego, Búho nocturno y Visitante. Al desbloquear se abren los ojos y aparece el personaje; después te siguen al inclinar el celular y parpadean.",
+      "En Ajustes puedes poner una imagen quieta de tu fondo en la pantalla de bloqueo."
     ],
-    "mejoras": [
-      "Ahora funciona desde Android 11."
-    ],
+    "mejoras": [],
     "correcciones": []
   }
 }
