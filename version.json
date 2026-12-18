@@ -1,20 +1,23 @@
 {
-  "codigo": 10,
-  "version": "0.9.0",
+  "codigo": 12,
+  "version": "0.10.0",
   "codigoMinimo": 0,
-  "apk": "https://github.com/fabio-leyton/fondos-3d-versiones/releases/download/v0.9.0/fondos3d-0.9.0.apk",
-  "sha256": "65c9ed98cecb90f27bd16f388539f5ecdba8c553248cf9ce9bf407c07b1b4934",
+  "apk": "https://github.com/fabio-leyton/fondos-3d-versiones/releases/download/v0.10.0/fondos3d-0.10.0.apk",
+  "sha256": "40c033ae356f68308f8c3d8f6fc3685cf38d39053045a6cf863f9c98383699af",
   "notas": {
-    "version": "0.9.0",
-    "codigo": 10,
+    "version": "0.10.0",
+    "codigo": 12,
     "fecha": "2026-12-17",
     "obligatoria": false,
     "novedades": [
-      "29 miradas nuevas, casi todas en negro: gatos, panteras, calaveras, dragón, lobo, samurái, demonio y más.",
-      "Diseños de solo ojos: de gato, de fuego, de reptil, de galaxia, hipnóticos y otros.",
-      "9 objetos con luz propia que se encienden al desbloquear: auto, moto, bombilla, farol, espada, diamante, bola de cristal, control y guitarra."
+      "Al aplicar un fondo eliges dónde: pantalla principal, pantalla de bloqueo o ambas."
     ],
-    "mejoras": [],
-    "correcciones": []
+    "mejoras": [
+      "Los ojos se abren primero y luego aparece el cuerpo también al desbloquear y al volver de una app.",
+      "Gasta menos batería con el celular quieto: en algunos celulares el fondo se redibujaba sin parar."
+    ],
+    "correcciones": [
+      "En algunos celulares el fondo se quedaba negro al bloquear y desbloquear rápido."
+    ]
   }
 }
